@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+# Meridian UI
+
+The components Meridian teams build their products with. They wrap
+[PrimeNG](https://primeng.org) and carry the Meridian theme, in light and dark.
+
+## Set up an application
+
+```ts
+import { provideMeridianUi } from '@meridian/ui';
+
+export const appConfig: ApplicationConfig = {
+  providers: [provideMeridianUi()],
+};
+```
+
+Add PrimeIcons to the global styles, and the `mrd-dark` class to `<html>` for the dark theme.
+
+## Use a component
+
+```ts
+import { MrdButton } from '@meridian/ui';
+
+@Component({
+  imports: [MrdButton],
+  template: `<mrd-button label="Save changes" (clicked)="save()" />`,
+})
+export class Settings {}
+```

@@ -1,0 +1,11 @@
+Meridian UI
+Copyright (c) 2026 Meridian
+
+This product is built on the following MIT-licensed software by PrimeTek:
+
+- PrimeNG 21 (https://primeng.org), Copyright (c) 2016-2026 PrimeTek
+- @primeuix/themes 2 (https://github.com/primefaces/primeuix), Copyright (c) PrimeTek
+- PrimeIcons 7 (https://github.com/primefaces/primeicons), Copyright (c) PrimeTek
+
+The theme in projects/ui/src/theme extends the Aura preset of @primeuix/themes.
+Each package carries its full license text.

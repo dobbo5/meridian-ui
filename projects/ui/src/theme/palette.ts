@@ -1,0 +1,45 @@
+/**
+ * Meridian brand ramps. They sit next to the ramps PrimeNG ships (red, green,
+ * sky...) and are referenced as `{harbor.600}`, `{ink.200}` or `{marigold.500}`.
+ */
+export const palette = {
+  harbor: {
+    50: '#eef7fb',
+    100: '#d5ebf5',
+    200: '#aed8ea',
+    300: '#79bdd9',
+    400: '#419bc0',
+    500: '#217ea5',
+    600: '#17658a',
+    700: '#155270',
+    800: '#17455d',
+    900: '#173a4f',
+    950: '#0d2636',
+  },
+  ink: {
+    50: '#f6f8fa',
+    100: '#eaeef2',
+    200: '#d5dce4',
+    300: '#b3bfcb',
+    400: '#8494a5',
+    500: '#617285',
+    600: '#4b5a6b',
+    700: '#3c4857',
+    800: '#29323e',
+    900: '#1a212b',
+    950: '#10151c',
+  },
+  marigold: {
+    50: '#fff8eb',
+    100: '#feebc7',
+    200: '#fdd58a',
+    300: '#fcba4d',
+    400: '#fba124',
+    500: '#f07f0b',
+    600: '#d45b06',
+    700: '#b03e09',
+    800: '#8f300e',
+    900: '#76290f',
+    950: '#441203',
+  },
+};

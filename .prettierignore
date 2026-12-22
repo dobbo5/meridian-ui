@@ -1,0 +1,5 @@
+dist
+storybook-static
+documentation.json
+pnpm-lock.yaml
+.angular
