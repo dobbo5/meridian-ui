@@ -41,7 +41,15 @@
               "projects/ui/.storybook/preview.css"
             ],
             "compodoc": true,
-            "compodocArgs": ["-e", "json", "-d", "projects/ui"],
+            "compodocArgs": [
+              "-e",
+              "json",
+              "-d",
+              "projects/ui",
+              "--disablePrivate",
+              "--disableProtected",
+              "--disableInternal"
+            ],
             "experimentalZoneless": true,
             "port": 6006
           }
@@ -57,7 +65,15 @@
               "projects/ui/.storybook/preview.css"
             ],
             "compodoc": true,
-            "compodocArgs": ["-e", "json", "-d", "projects/ui"],
+            "compodocArgs": [
+              "-e",
+              "json",
+              "-d",
+              "projects/ui",
+              "--disablePrivate",
+              "--disableProtected",
+              "--disableInternal"
+            ],
             "experimentalZoneless": true,
             "outputDir": "storybook-static"
           }
